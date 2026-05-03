@@ -1,0 +1,13 @@
+1,Buddy,3,Dog,false
+2,Lucy,2,Cat,true
+4,Bella,1,Cat,false
+5,Rocky,5,Dog,true
+6,Luna,2,Cat,true
+7,Dicky,3,Dog,false
+8,Smriti,1,Cat,false
+9,Samuel,4,Dog,true
+10,Krishna,2,Cat,false
+11,Marzia,12,Dog,false
+12,Naser,12,Dog,true
+13,William,3,Dog,false
+14,Hazel,4,Cat,false
